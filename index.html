@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>无锡→日照→威海(荣成)→徐州 8天家庭自驾游攻略（方案C）</title>
+<style>
+:root {
+  --primary: #2563eb;
+  --primary-light: #dbeafe;
+  --accent: #f59e0b;
+  --accent-light: #fef3c7;
+  --success: #16a34a;
+  --success-light: #dcfce7;
+  --danger: #dc2626;
+  --danger-light: #fee2e2;
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text: #1e293b;
+  --text-secondary: #64748b;
+  --border: #e2e8f0;
+  --radius: 12px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 15px;
+  padding-bottom: 40px;
+}
+.header {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: white;
+  padding: 28px 20px 24px;
+  text-align: center;
+}
+.header h1 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+.header .subtitle { font-size: 13px; opacity: 0.9; }
+.header .meta-tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 12px; }
+.header .tag { background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-size: 12px; }
+.container { max-width: 800px; margin: 0 auto; padding: 0 16px; }
+section { margin-top: 20px; }
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary);
+  padding: 12px 0 8px;
+  border-bottom: 2px solid var(--primary);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-title .icon { font-size: 22px; }
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.card-title { font-size: 15px; font-weight: 600; margin-bottom: 10px; color: var(--text); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { background: var(--primary-light); color: var(--primary); font-weight: 600; padding: 8px 6px; text-align: left; }
+th:first-child { border-radius: 6px 0 0 6px; }
+th:last-child { border-radius: 0 6px 6px 0; }
+td { padding: 8px 6px; border-bottom: 1px solid var(--border); vertical-align: top; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f1f5f9; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+.badge-free { background: var(--success-light); color: var(--success); }
+.badge-pay { background: var(--accent-light); color: var(--accent); }
+.badge-drive { background: var(--primary-light); color: var(--primary); }
+.badge-rest { background: #f1f5f9; color: var(--text-secondary); }
+.day-header {
+  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+  color: white;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  margin-bottom: 0;
+}
+.day-header .day-num { font-size: 12px; opacity: 0.8; }
+.day-header .day-title { font-size: 16px; font-weight: 700; margin-top: 2px; }
+.day-header .day-meta { font-size: 12px; opacity: 0.9; margin-top: 4px; }
+.timeline { position: relative; padding-left: 20px; margin-top: 12px; }
+.timeline::before { content: ''; position: absolute; left: 6px; top: 4px; bottom: 4px; width: 2px; background: var(--border); }
+.timeline-item { position: relative; padding-bottom: 14px; }
+.timeline-item::before { content: ''; position: absolute; left: -18px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--primary); border: 2px solid white; box-shadow: 0 0 0 2px var(--primary); }
+.timeline-time { font-size: 13px; font-weight: 600; color: var(--primary); }
+.timeline-content { font-size: 14px; color: var(--text); margin-top: 2px; }
+.timeline-note { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.highlight-box { background: var(--accent-light); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 12px 14px; margin: 10px 0; font-size: 13px; }
+.tip-box { background: var(--success-light); border-left: 4px solid var(--success); border-radius: 0 8px 8px 0; padding: 12px 14px; margin: 10px 0; font-size: 13px; }
+.warn-box { background: var(--danger-light); border-left: 4px solid var(--danger); border-radius: 0 8px 8px 0; padding: 12px 14px; margin: 10px 0; font-size: 13px; }
+.charge-stop { background: var(--primary-light); border-radius: 8px; padding: 10px 12px; margin: 8px 0; font-size: 13px; display: flex; align-items: flex-start; gap: 8px; }
+.charge-stop .bolt { font-size: 18px; }
+.budget-total { background: linear-gradient(135deg, #16a34a 0%, #15803d 100%); color: white; border-radius: var(--radius); padding: 20px; text-align: center; margin: 16px 0; }
+.budget-total .amount { font-size: 32px; font-weight: 700; }
+.budget-total .label { font-size: 13px; opacity: 0.9; margin-top: 4px; }
+.checklist { list-style: none; }
+.checklist li { padding: 6px 0 6px 28px; position: relative; font-size: 14px; }
+.checklist li::before { content: '☐'; position: absolute; left: 0; top: 5px; font-size: 18px; color: var(--text-secondary); }
+.checklist li:checked::before { content: '☑'; color: var(--success); }
+.checklist-group { margin-bottom: 14px; }
+.checklist-group-title { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+.summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+.summary-card { background: var(--card-bg); border-radius: 10px; padding: 14px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.summary-card .icon { font-size: 28px; }
+.summary-card .value { font-size: 20px; font-weight: 700; color: var(--primary); margin-top: 4px; }
+.summary-card .label { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.route-map { background: var(--card-bg); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.route-line { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; justify-content: center; margin: 10px 0; }
+.route-city { background: var(--primary); color: white; padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+.route-arrow { color: var(--text-secondary); font-size: 14px; }
+.route-info { text-align: center; font-size: 12px; color: var(--text-secondary); margin-top: 6px; }
+@media (max-width: 600px) {
+  .header h1 { font-size: 17px; }
+  .container { padding: 0 12px; }
+  table { font-size: 12px; }
+  th, td { padding: 6px 4px; }
+  .section-title { font-size: 16px; }
+  .summary-grid { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🚗 无锡→日照→威海(荣成)→徐州</h1>
+  <p class="subtitle">8天家庭自驾游完整攻略（方案C · 修订版）</p>
+  <div class="meta-tags">
+    <span class="tag">📅 2026.8.2-8.9</span>
+    <span class="tag">👨‍👩‍👧‍👦 6人家庭</span>
+    <span class="tag">🔋 理想i8纯电</span>
+    <span class="tag">💰 预算约¥12,400</span>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- 行程总览 -->
+<section id="overview">
+  <div class="section-title"><span class="icon">📍</span> 行程总览</div>
+  
+  <div class="route-map">
+    <div class="route-line">
+      <span class="route-city">无锡</span>
+      <span class="route-arrow">→ 450km</span>
+      <span class="route-city">日照</span>
+      <span class="route-arrow">→ 420km</span>
+      <span class="route-city">威海市区</span>
+      <span class="route-arrow">→ 40km</span>
+      <span class="route-city">北辰酒店(逍遥湾)</span>
+      <span class="route-arrow">→ 600km</span>
+      <span class="route-city">徐州</span>
+      <span class="route-arrow">→ 500km</span>
+      <span class="route-city">无锡</span>
+    </div>
+    <div class="route-info">全程约1,970km · 无轮渡 · 电费¥0（理想免费充电额度）</div>
+  </div>
+
+  <div class="summary-grid">
+    <div class="summary-card"><div class="icon">🛣️</div><div class="value">1,970</div><div class="label">总里程(km)</div></div>
+    <div class="summary-card"><div class="icon">🏠</div><div class="value">7晚</div><div class="label">住宿</div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">📅 每日概览</div>
+    <table>
+      <thead>
+        <tr><th>Day</th><th>日期</th><th>行程</th><th>车程</th><th>住宿</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>1</strong></td><td>8/2 周日</td><td>无锡→日照(450km) · 下午万平口玩水+灯塔看日落</td><td>5h45min</td><td>星程万象汇</td></tr>
+        <tr><td><strong>2</strong></td><td>8/3 周一</td><td>日照：刘家湾赶海+世帆赛基地/太公岛牡蛎公园+万平口日落</td><td>0</td><td>同上</td></tr>
+        <tr><td><strong>3</strong></td><td>8/4 周二</td><td>日照：海滨森林公园+东夷小镇(古风小吃夜景)</td><td>0</td><td>同上</td></tr>
+        <tr><td><strong>4</strong></td><td>8/5 周三</td><td>日照→威海市区沿海→北辰</td><td>5h+沿海游</td><td>北辰酒店(逍遥湾)</td></tr>
+        <tr><td><strong>5</strong></td><td>8/6 周四</td><td>荣成西线：海驴岛+神雕山(西霞口)+那香海(布鲁威斯+钻石沙滩+金石湾)</td><td>约1h往返</td><td>北辰酒店(逍遥湾)</td></tr>
+        <tr><td><strong>6</strong></td><td>8/7 周五</td><td>荣成东线：成山头(日出)+福如东海+摩天岭+鸡鸣岛</td><td>约1.5h往返</td><td>北辰酒店(逍遥湾)</td></tr>
+        <tr><td><strong>7</strong></td><td>8/8 周六</td><td>北辰→徐州（睡懒觉慢出发）</td><td>7h</td><td>汉庭市政府金融中心</td></tr>
+        <tr><td><strong>8</strong></td><td>8/9 周日</td><td>徐州→无锡（以吃为主）</td><td>5.5h</td><td>返程到家</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tip-box">
+    <strong>💡 设计思路：</strong>日照(3晚)慢玩 → Day4 沿海玩过威海市区、当晚住东边逍遥湾的北辰酒店 → Day5/6 集中玩荣成东海岸（西霞口、成山头、那香海、鸡鸣岛）→ Day7 睡饱再长途去徐州吃美食 → Day8 返程。荣成景点群多在威海东边40+km，住逍遥湾比住威海市区每天少跑冤枉路。
+  </div>
+  <div class="warn-box">
+    <strong>⚠️ 重要提示：</strong>威海城投北辰酒店位于<strong>威海经开区逍遥湾海水浴场</strong>（距威海站约16km、距荣成市区约40km），并非荣成城区。去成山头/那香海等景点单程仍需 40–60 分钟。
+  </div>
+</section>
+
+<!-- 每日行程 -->
+<section id="daily">
+  <div class="section-title"><span class="icon">🗺️</span> 每日详细行程</div>
+
+  <!-- Day 1 -->
+  <div class="day-header">
+    <div class="day-num">Day 1 · 8月2日 周日</div>
+    <div class="day-title">🚗 无锡 → 日照</div>
+    <div class="day-meta">450km · 约5h45min（含充电）· 住宿：星程万象汇</div>
+  </div>
+  <div class="card">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">7:15</div>
+        <div class="timeline-content"><strong>出发前在家/小区充满电</strong></div>
+        <div class="timeline-note">满电100%出发，检查轮胎/刹车/空调/冷却液</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">7:30</div>
+        <div class="timeline-content">无锡出发，沈海高速</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">10:00</div>
+        <div class="timeline-content">⚡ 东台服务区充电（约200km处）</div>
+        <div class="timeline-note">120kW快充，30-40min，期间休息上厕所</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">10:45</div>
+        <div class="timeline-content">继续出发</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">13:15</div>
+        <div class="timeline-content">抵达日照，入住星程酒店</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">15:00</div>
+        <div class="timeline-content">🏖️ <strong>万平口海滨浴场</strong></div>
+        <div class="timeline-note">免费 · 沙质细腻，孩子玩沙玩水，老人海边漫步</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">18:00</div>
+        <div class="timeline-content">🌅 <strong>灯塔风景区</strong>看日落（免费）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">18:30</div>
+        <div class="timeline-content">🍽️ 晚餐：海鲜大排档（人均¥60）</div>
+        <div class="timeline-note">日照海鲜性价比极高</div>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <strong>门票：</strong>万平口/灯塔均免费 ｜ <strong>餐饮预算：</strong>¥630
+    </div>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="day-header">
+    <div class="day-num">Day 2 · 8月3日 周一</div>
+    <div class="day-title">🏖️ 日照 — 全天放松</div>
+    <div class="day-meta">不换城市 · 住宿：星程万象汇</div>
+  </div>
+  <div class="card">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">8:00</div>
+        <div class="timeline-content">早餐（星程含早）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">9:00</div>
+        <div class="timeline-content">🦀 <strong>刘家湾赶海园</strong>（¥45/成人）</div>
+        <div class="timeline-note">务必提前查潮汐表！微信小程序"潮汐表精灵"，退潮后1-2h去最好。带小桶、小铲子、防晒帽</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">12:00</div>
+        <div class="timeline-content">午餐：附近小炒（人均¥40）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">14:00</div>
+        <div class="timeline-content">回酒店午休</div>
+        <div class="timeline-note">高温时段休息，老人孩子尤其需要</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">15:00</div>
+        <div class="timeline-content">⛵ <strong>世帆赛基地</strong>（免费）→ 🦪 <strong>太公岛牡蛎公园</strong>（免费轻赶海）</div>
+        <div class="timeline-note">白帆碧海慢走拍照；太公岛浅滩礁石，爸妈游玩无压力</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">18:30</div>
+        <div class="timeline-content">🌅 万平口/灯塔看日落</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">19:30</div>
+        <div class="timeline-content">🍽️ 晚餐：海鲜烧烤（人均¥55）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">晚上</div>
+        <div class="timeline-content">⚡ 找充电桩补满电，为明天做准备</div>
+      </div>
+    </div>
+    <div class="warn-box">
+      <strong>⚠️ 赶海提醒：</strong>退潮时去才能捡到东西。注意涨潮时间，涨潮前必须返回。带防滑鞋/洞洞鞋。
+    </div>
+    <div class="highlight-box">
+      <strong>门票：</strong>刘家湾赶海园¥130（2成人×¥45+1儿童×¥40，6岁/65岁/60岁免票）｜ <strong>餐饮预算：</strong>¥570
+    </div>
+  </div>
+
+  <!-- Day 3 -->
+  <div class="day-header">
+    <div class="day-num">Day 3 · 8月4日 周二</div>
+    <div class="day-title">🏖️ 日照 — 全天（森林公园+小镇）</div>
+    <div class="day-meta">不换城市 · 住宿：星程万象汇</div>
+  </div>
+  <div class="card">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">8:00</div>
+        <div class="timeline-content">早餐（星程含早）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">9:00</div>
+        <div class="timeline-content">🌲 <strong>日照海滨国家森林公园</strong></div>
+        <div class="timeline-note">门票¥60/成人，60岁以上半价，70岁免票。万亩水杉林遮阴避暑，8月最舒服，逛累随时歇脚</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">12:00</div>
+        <div class="timeline-content">午餐：附近海鲜（人均¥45）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">14:00</div>
+        <div class="timeline-content">回酒店午休</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">16:00</div>
+        <div class="timeline-content">🏮 <strong>东夷小镇</strong>（免费）</div>
+        <div class="timeline-note">古风滨海小镇，特色小吃+夜景雅致，傍晚浅尝日照小吃</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">可选</div>
+        <div class="timeline-content">🛍️ <strong>石臼老街</strong>（免费）买日照特产</div>
+        <div class="timeline-note">鱿鱼丝、烤虾等，返程前带点</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">晚上</div>
+        <div class="timeline-content">⚡ 找充电桩补满电，为明天去威海做准备</div>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <strong>门票：</strong>森林公园¥210（2成人¥120+10岁¥30+65岁/60岁各¥30，6岁免票）｜ <strong>餐饮预算：</strong>¥570
+    </div>
+  </div>
+
+  <!-- Day 4 -->
+  <div class="day-header">
+    <div class="day-num">Day 4 · 8月5日 周三</div>
+    <div class="day-title">🚗 日照 → 威海市区沿海 → 北辰酒店</div>
+    <div class="day-meta">420km长途 + 威海沿海一日游 · 住宿：北辰酒店(逍遥湾)</div>
+  </div>
+  <div class="card">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">8:00</div>
+        <div class="timeline-content">早餐（星程含早），退房，满电出发</div>
+        <div class="timeline-note">确认昨晚已充到80%+</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">8:00</div>
+        <div class="timeline-content">日照出发，威青高速</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">11:00</div>
+        <div class="timeline-content">⚡ <strong>海阳服务区</strong>（约250km处）</div>
+        <div class="timeline-note">午饭+充电一举两得！快充桩4个，充30-40min，期间吃饭休息</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">12:30</div>
+        <div class="timeline-content">继续出发</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">13:30</div>
+        <div class="timeline-content">抵达威海市区，<strong>沿海一线一路玩过去</strong>（不先去酒店）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">13:40</div>
+        <div class="timeline-content">📸 <strong>火炬八街</strong>（日系网红小路）</div>
+        <div class="timeline-note">必打卡，浅逛20-30min，停车靠路边</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">14:20</div>
+        <div class="timeline-content">🏖️ <strong>葡萄滩 / 远遥码头</strong></div>
+        <div class="timeline-note">北部海岸，看海拍照，平缓无压力</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">15:10</div>
+        <div class="timeline-content">⛰️ <strong>猫头山 2号 / 3号观景台</strong></div>
+        <div class="timeline-note">必去！环海路经典机位，停2号/3号即可（其余台阶多放弃）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">16:10</div>
+        <div class="timeline-content">🌊 <strong>海源公园</strong>（弹性·看时间）</div>
+        <div class="timeline-note">渔船码头、复古拍照，顺路可停</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">16:40</div>
+        <div class="timeline-content">🛣️ <strong>北山路</strong>沿海拍照（弹性·看时间）</div>
+        <div class="timeline-note">一段景观路，海边慢开拍照</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">17:10</div>
+        <div class="timeline-content">🏛️ <strong>幸福门</strong>（弹性·看时间）</div>
+        <div class="timeline-note">威海地标"大相框"，和威海公园挨着，二选一即可</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">17:40</div>
+        <div class="timeline-content">🌳 <strong>威海公园</strong> → 🌅 <strong>海上公园</strong>（搁浅游轮）</div>
+        <div class="timeline-note">市中心海边，海上公园有搁浅游轮可拍</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">18:30</div>
+        <div class="timeline-content">🦀 <strong>九龙湾</strong> 赶海（看潮汐是否合适）</div>
+        <div class="timeline-note">⚠️ 赶海必须查当日退潮时间，非傍晚都有退潮；不合适就直接去吃饭</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">19:30</div>
+        <div class="timeline-content">🍽️ <strong>韩乐坊</strong>晚餐（韩餐一条街）</div>
+        <div class="timeline-note">口味清淡适配长辈。烤肉、鲅鱼水饺、海鲜粥（人均¥60）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">21:00</div>
+        <div class="timeline-content">🚗 韩乐坊 → <strong>北辰酒店(逍遥湾)</strong> 入住</div>
+        <div class="timeline-note">约30min车程，今晚正式住进逍遥湾，开启荣成段</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">晚</div>
+        <div class="timeline-content">⚡ 北辰酒店附近补满电（大型酒店一般有桩，确认一下）</div>
+      </div>
+    </div>
+    <div class="warn-box">
+      <strong>⚠️ Day4 偏赶提示：</strong>从日照开5小时过来，再连轴玩10个点，6人含老人小孩会很累。<strong>必去保底：火炬八街、猫头山、韩乐坊</strong>；海源/北山/幸福门挑1-2个；九龙湾看潮汐再决定。实在累就精简，别硬凑。
+    </div>
+    <div class="highlight-box">
+      <strong>门票：</strong>火炬八街/葡萄滩/猫头山/海源/北山/幸福门/威海公园/海上公园/九龙湾/韩乐坊 全部免费 ｜ <strong>餐饮预算：</strong>¥560
+    </div>
+  </div>
+
+  <!-- Day 5 -->
+  <div class="day-header">
+    <div class="day-num">Day 5 · 8月6日 周四</div>
+    <div class="day-title">🌊 荣成西线：海驴岛+神雕山(西霞口) + 那香海玩水</div>
+    <div class="day-meta">住北辰，东行约40-60min · 住宿：北辰酒店(逍遥湾)</div>
+  </div>
+  <div class="card">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">8:00</div>
+        <div class="timeline-content">早餐，北辰出发（约50min到西霞口）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">9:00</div>
+        <div class="timeline-content">🐦 <strong>海驴岛</strong> 坐船喂海鸥（龙眼港码头·西霞口）</div>
+        <div class="timeline-note">早班船约7:30开，建议赶早班，上午海鸥最活跃。船程20-30min，带面包/火腿肠喂鸥</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">11:30</div>
+        <div class="timeline-content">🦁 <strong>神雕山野生动物园</strong>（西霞口，与海驴岛同村）</div>
+        <div class="timeline-note">依山傍海、动物散养，孩子最爱。约3-4h，建议坐观光车省力。本版从 Day6 挪来，与海驴岛合并，省一次跨段折返</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">13:00</div>
+        <div class="timeline-content">🍽️ 西霞口/成山镇午餐（海鲜实惠）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">14:30</div>
+        <div class="timeline-content">🚗 东行约20km到那香海</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">15:00</div>
+        <div class="timeline-content">🏖️ <strong>那香海钻石沙滩 / 爱琴海沙滩</strong> 玩水游泳</div>
+        <div class="timeline-note">💧 沙细水清，近海50m水深仅半米，最适合全家下海，有淋浴更衣室。<strong>带泳衣！</strong></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">16:30</div>
+        <div class="timeline-content">🚢 <strong>布鲁威斯号</strong> 搁浅巨轮拍照（那香海方向）</div>
+        <div class="timeline-note">⚠️ 免费但夏季环海公路极堵、停车难。建议傍晚去，光影好且比正午稍好；带防滑鞋，别攀爬船体</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">17:40</div>
+        <div class="timeline-content">🏘️ <strong>金石湾艺术园区</strong>（那香海·海草房）</div>
+        <div class="timeline-note">特色海草房建筑群，拍照出片，约1h。时间紧/累可舍弃</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">19:30</div>
+        <div class="timeline-content">🍽️ 成山镇 / 那香海 / 回北辰附近晚餐</div>
+        <div class="timeline-note">吃完约40-60min回北辰</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">晚</div>
+        <div class="timeline-content">⚡ 北辰附近补满电</div>
+      </div>
+    </div>
+    <div class="warn-box">
+      <strong>⚠️ Day5 偏满提示：</strong>神雕山(3-4h)+海驴岛(2-3h)是时间大头，再叠加那香海玩水会比较充实。<strong>那香海钻石沙滩玩水必带泳衣</strong>；金石湾弹性可取舍；布鲁威斯号傍晚也可能堵，早点到或清晨去。
+    </div>
+    <div class="highlight-box">
+      <strong>门票：</strong>布鲁威斯号/金石湾/那香海钻石沙滩免费；神雕山+海驴岛为付费（见门票表）｜ <strong>餐饮预算：</strong>¥780
+    </div>
+  </div>
+
+  <!-- Day 6 -->
+  <div class="day-header">
+    <div class="day-num">Day 6 · 8月7日 周五</div>
+    <div class="day-title">🏝️ 荣成东线：成山头(日出) + 福如东海 + 摩天岭 + 鸡鸣岛</div>
+    <div class="day-meta">住北辰 · 住宿：北辰酒店(逍遥湾)</div>
+  </div>
+  <div class="card">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">4:30</div>
+        <div class="timeline-content">🌅 <strong>有精力的去成山头看日出</strong>（中国最东端"天尽头"）</div>
+        <div class="timeline-note">夏季日出约4:45。<strong>老人小孩建议不去，在酒店睡；分两批：年轻人看完日出回酒店接人</strong></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">8:00</div>
+        <div class="timeline-content">🏯 <strong>福如东海文化园</strong>（成山头景区内）</div>
+        <div class="timeline-note">以"福"文化为主题，有古装/实景演出。<strong>演出时间需提前查（日间/夜场场次），按场次安排到达</strong>。本版从 Day5 挪来，与成山头同区集中玩</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">10:00</div>
+        <div class="timeline-content">🚡 <strong>摩天岭跨海索道</strong>（成山头景区内，与成山头同区）</div>
+        <div class="timeline-note">亚洲最长跨海索道，海上看海岸线，约1-1.5h。本版从 Day5 挪来，因它本就在成山头，配对后两天都不再东西跨</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">12:00</div>
+        <div class="timeline-content">🍽️ 午餐（成山镇 / 那香海方向）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">14:00</div>
+        <div class="timeline-content">⛴️ <strong>鸡鸣岛</strong> 坐船 + 半山咖啡（港西码头）</div>
+        <div class="timeline-note">💧 海岛渔村，可海边玩水/赶海；船程约20min，<strong>注意末班船（约17:00前）</strong>；半山咖啡建在半山腰，岛上排队，控制好时间</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">18:00</div>
+        <div class="timeline-content">🚗 回北辰酒店</div>
+        <div class="timeline-note">港西→逍遥湾约50-60min</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">晚</div>
+        <div class="timeline-content">⚡ 北辰附近补满电，为明天长途去徐州做准备</div>
+      </div>
+    </div>
+    <div class="warn-box">
+      <strong>⚠️ Day6 提示：</strong>成山头+福如东海+摩天岭都在成山头景区内，集中半天玩完最顺；下午西行到那香海坐鸡鸣岛。鸡鸣岛务必卡末班船（约17:00前），带好小孩防落水。
+    </div>
+    <div class="highlight-box">
+      <strong>门票：</strong>成山头/摩天岭/鸡鸣岛为付费（见门票表）；福如东海园区免费（演出可能另收费）｜ <strong>餐饮预算：</strong>¥780
+    </div>
+  </div>
+
+  <!-- Day 7 -->
+  <div class="day-header">
+    <div class="day-num">Day 7 · 8月8日 周六</div>
+    <div class="day-title">😴 北辰 → 徐州（睡饱懒觉慢出发）</div>
+    <div class="day-meta">约600km · 约7h（途充2次）· 住宿：汉庭徐州市政府金融中心</div>
+  </div>
+  <div class="card">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">睡到自然醒</div>
+        <div class="timeline-content">🍳 北辰早餐 / 附近多吃点</div>
+        <div class="timeline-note">满电出发。今天不安排景点，养精蓄锐</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">~11:30-12:00</div>
+        <div class="timeline-content">退房，北辰出发（沈海高速向南）</div>
+        <div class="timeline-note">比原计划晚出发，睡饱再走，到徐州约晚上</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">途中</div>
+        <div class="timeline-content">⚡ <strong>日照服务区</strong>充电（约270km处）</div>
+        <div class="timeline-note">快充30-40min，休息上厕所</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">途中</div>
+        <div class="timeline-content">⚡ <strong>临沂服务区</strong>充电 + 午饭</div>
+        <div class="timeline-note">服务区解决午餐，省时间</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">~20:00-21:00</div>
+        <div class="timeline-content">🏨 抵达徐州，入住<strong>汉庭徐州市政府金融中心酒店</strong></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">晚</div>
+        <div class="timeline-content">🍽️ 徐州晚餐（地锅鸡等，人均¥50）</div>
+      </div>
+    </div>
+    <div class="tip-box">
+      <strong>💡 提示：</strong>北辰→徐州约600km，中途2次充电与休息/吃饭合并，实际额外等待约1h。睡懒觉晚出发，预计晚上8-9点到徐州，不赶。
+    </div>
+    <div class="highlight-box">
+      <strong>餐饮预算：</strong>¥590（早饭+服务区午饭+徐州晚饭）
+    </div>
+  </div>
+
+  <!-- Day 8 -->
+  <div class="day-header">
+    <div class="day-num">Day 8 · 8月9日 周日</div>
+    <div class="day-title">🍜 徐州 → 无锡（以吃为主）</div>
+    <div class="day-meta">约500km · 约5.5h（途充1-2次）· 返程到家</div>
+  </div>
+  <div class="card">
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">早</div>
+        <div class="timeline-content">🍳 徐州特色早饭（啥汤/包子/油条）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">上午</div>
+        <div class="timeline-content">随意逛（云龙湖 / 户部山古民居 / 回龙窝，轻松不赶）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">午</div>
+        <div class="timeline-content">🍽️ 徐州特色午饭（地锅鸡 / 把子肉，人均¥50）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">~13:00</div>
+        <div class="timeline-content">满电出发，徐州→无锡（京沪高速）</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">途中</div>
+        <div class="timeline-content">⚡ <strong>睢宁/淮安服务区</strong>充电1-2次</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">~19:00</div>
+        <div class="timeline-content">🏠 抵达无锡，到家</div>
+      </div>
+    </div>
+    <div class="highlight-box">
+      <strong>餐饮预算：</strong>¥340（徐州早饭+午饭）
+    </div>
+  </div>
+</section>
+
+<!-- 充电规划 -->
+<section id="charging">
+  <div class="section-title"><span class="icon">⚡</span> 充电规划</div>
+  
+  <div class="card">
+    <div class="card-title">各段充电方案</div>
+    <table>
+      <thead>
+        <tr><th>Day</th><th>路段</th><th>里程</th><th>充电方案</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>无锡→日照</td><td>450km</td><td>出发满电，中途<strong>东台服务区</strong>充1次</td></tr>
+        <tr><td>4</td><td>日照→威海</td><td>420km</td><td>前一晚补满，中途<strong>海阳服务区</strong>充1次（与午饭合并）；晚到北辰附近补电</td></tr>
+        <tr><td>5-6</td><td>北辰↔荣成景点</td><td>单程40-60km</td><td>每晚在北辰附近补满，第二天满电出发</td></tr>
+        <tr><td>7</td><td>北辰→徐州</td><td>600km</td><td>前一晚充满，途中<strong>日照服务区+临沂服务区</strong>各充1次（含午饭）</td></tr>
+        <tr><td>8</td><td>徐州→无锡</td><td>500km</td><td>前一晚充满，途中<strong>睢宁/淮安服务区</strong>充1-2次</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px; color:var(--text-secondary); margin-top:8px;">北辰酒店（大型五钻酒店）一般有充电桩，但出发前请确认；若无可就近找公共快充。日照/荣成段短途，满电足够往返。</p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">确认有快充桩的服务区</div>
+    <table>
+      <thead>
+        <tr><th>服务区</th><th>位置</th><th>使用时间</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>东台服务区</td><td>沈海高速·江苏段（无锡出发约200km）</td><td>Day 1</td></tr>
+        <tr><td>海阳服务区</td><td>威青高速（日照→威海中途，约250km处）</td><td>Day 4（与午饭合并）</td></tr>
+        <tr><td>日照服务区</td><td>沈海高速·山东段</td><td>Day 7 返程</td></tr>
+        <tr><td>临沂服务区</td><td>日兰/京沪高速（北辰→徐州中途）</td><td>Day 7 返程（含午饭）</td></tr>
+        <tr><td>睢宁/淮安服务区</td><td>京沪高速（徐州→无锡中途）</td><td>Day 8 返程</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-title">充电习惯</div>
+    <ul style="padding-left: 20px; font-size: 14px; line-height: 2;">
+      <li>每晚在北辰附近补满电，第二天满电出发</li>
+      <li>电量低于30%开始找桩，不要等到20%以下</li>
+      <li>快充充到80%就够走，80%以上充电速度很慢</li>
+      <li>长途段（Day 1/4/7/8）出发前务必100%</li>
+      <li>充电时锁车，带好贵重物品</li>
+    </ul>
+  </div>
+
+  <div class="warn-box">
+    <strong>⚠️ 夏季EV注意事项：</strong>高温暴晒后电池温度高，充电速度可能变慢（正常现象）。空调开24℃即可，每降1℃多耗3-5%续航。满载6人行李电耗增加约5-8%。暑期旺季服务区充电桩可能排队，尽量早出发、错峰充电。
+  </div>
+
+  <div class="tip-box">
+    <strong>💡 必装App：</strong>e充电（国网官方）、特来电、高德/百度地图搜"充电站"
+  </div>
+</section>
+
+<!-- 住宿信息 -->
+<section id="hotel">
+  <div class="section-title"><span class="icon">🏨</span> 住宿信息</div>
+  <div class="card">
+    <table>
+      <thead>
+        <tr><th>城市</th><th>酒店</th><th>房型</th><th>晚数</th><th>总价</th><th>到核心景点</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>日照</td><td>星程日照万象汇万平口</td><td>高级双床房</td><td>3晚</td><td>¥1,431</td><td>万平口2.3km/7min</td></tr>
+        <tr><td>逍遥湾</td><td>威海城投北辰酒店(逍遥湾海水浴场店)</td><td>高级双床房</td><td>3晚</td><td>¥2,034*</td><td>距成山头/那香海约40-60min</td></tr>
+        <tr><td>徐州</td><td>汉庭徐州市政府金融中心酒店</td><td>高级双床房</td><td>1晚</td><td>¥250</td><td>市中心，方便出发</td></tr>
+        <tr style="font-weight:700;"><td colspan="3">合计</td><td>7晚</td><td>¥3,715</td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tip-box">
+    <strong>💡 小贴士：</strong>星程是华住旗下连锁，通常含早。北辰酒店为五钻大酒店（¥678/间起，*按¥678×3估算，以实际下单为准），不含早需自理；位置在威海经开区逍遥湾，去荣成景点需东行40-60min。汉庭¥250/间为朋友推荐价。另一间房住宿费未计入预算。日照需3晚、北辰需3晚，若原订单是2晚请加1晚。
+  </div>
+</section>
+
+<!-- 门票 -->
+<section id="tickets">
+  <div class="section-title"><span class="icon">🎫</span> 门票费用</div>
+  
+  <div class="card">
+    <div class="card-title">🆓 免费景点</div>
+    <table>
+      <thead><tr><th>城市</th><th>景点</th><th>使用日</th></tr></thead>
+      <tbody>
+        <tr><td>日照</td><td>万平口海滨浴场</td><td>Day 1、2</td></tr>
+        <tr><td>日照</td><td>灯塔风景区</td><td>Day 1、2 日落</td></tr>
+        <tr><td>日照</td><td>世帆赛基地</td><td>Day 2</td></tr>
+        <tr><td>日照</td><td>太公岛牡蛎公园</td><td>Day 2</td></tr>
+        <tr><td>日照</td><td>东夷小镇 / 石臼老街</td><td>Day 3</td></tr>
+        <tr><td>威海市区</td><td>火炬八街 / 葡萄滩 / 猫头山 / 海源公园 / 北山路 / 幸福门 / 威海公园 / 海上公园 / 九龙湾</td><td>Day 4</td></tr>
+        <tr><td>荣成</td><td>布鲁威斯号搁浅巨轮</td><td>Day 5</td></tr>
+        <tr><td>荣成</td><td>那香海钻石沙滩 / 爱琴海沙滩（玩水）</td><td>Day 5</td></tr>
+        <tr><td>荣成</td><td>金石湾艺术园区（海草房）</td><td>Day 5</td></tr>
+        <tr><td>荣成</td><td>福如东海文化园（古装演出园区）</td><td>Day 6</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px; color:var(--text-secondary); margin-top:6px;">* 福如东海文化园园区免费，古装演出可能单独收费，以景区公示为准。</p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">💰 付费景点（6人费用·票价为估算，以实际为准）</div>
+    <table>
+      <thead><tr><th>景点</th><th>参考票价</th><th>6人估算</th><th>优惠依据</th></tr></thead>
+      <tbody>
+        <tr><td>刘家湾赶海园（日照）</td><td>¥45/成人</td><td>¥130</td><td>6岁/65岁/60岁免票</td></tr>
+        <tr><td>日照海滨国家森林公园</td><td>¥60/成人</td><td>¥210</td><td>60岁以上半价，70岁免票</td></tr>
+        <tr><td>摩天岭索道（西霞口）</td><td>¥90/成人</td><td>¥315*</td><td>儿童/老人优惠票</td></tr>
+        <tr><td>海驴岛（西霞口·含船）</td><td>¥130/成人</td><td>¥415*</td><td>儿童/老人优惠票</td></tr>
+        <tr><td>神雕山野生动物园（西霞口）</td><td>¥160/成人</td><td>¥560*</td><td>60岁以上半价，儿童优惠</td></tr>
+        <tr><td>成山头（含景交）</td><td>¥170/成人</td><td>¥595*</td><td>60岁以上半价，儿童优惠</td></tr>
+        <tr><td>鸡鸣岛（船票）</td><td>¥80/成人</td><td>¥280*</td><td>儿童/老人优惠票</td></tr>
+        <tr style="font-weight:700;"><td colspan="2">合计</td><td>约¥2,505</td><td>票价为估算*</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px; color:var(--text-secondary); margin-top:6px;">* 西霞口系景点（摩天岭/海驴岛/神雕山）常推联票，实际6人费用可能低于或高于估算；成山头、鸡鸣岛票价以官网为准。原方案刘公岛（¥321）已按新方案取消。</p>
+  </div>
+</section>
+
+<!-- 餐饮 -->
+<section id="food">
+  <div class="section-title"><span class="icon">🍽️</span> 餐饮预算</div>
+  <div class="card">
+    <table>
+      <thead><tr><th>Day</th><th>城市</th><th>早餐</th><th>午餐</th><th>晚餐</th><th>小计</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>无锡→日照</td><td>¥0(家)</td><td>¥250</td><td>¥380</td><td>¥630</td></tr>
+        <tr><td>2</td><td>日照</td><td>¥0(含早)</td><td>¥240</td><td>¥330</td><td>¥570</td></tr>
+        <tr><td>3</td><td>日照</td><td>¥0(含早)</td><td>¥240</td><td>¥330</td><td>¥570</td></tr>
+        <tr><td>4</td><td>日照→威海</td><td>¥0(含早)</td><td>¥200</td><td>¥360</td><td>¥560</td></tr>
+        <tr><td>5</td><td>荣成(西线)</td><td>¥90</td><td>¥300</td><td>¥390</td><td>¥780</td></tr>
+        <tr><td>6</td><td>荣成(东线)</td><td>¥90</td><td>¥300</td><td>¥390</td><td>¥780</td></tr>
+        <tr><td>7</td><td>北辰→徐州</td><td>¥90</td><td>¥200</td><td>¥300</td><td>¥590</td></tr>
+        <tr><td>8</td><td>徐州→无锡</td><td>¥90</td><td>¥250</td><td>¥0(家)</td><td>¥340</td></tr>
+        <tr style="font-weight:700;"><td colspan="2">正餐合计</td><td>¥270</td><td>¥1,780</td><td>¥2,480</td><td>¥4,530</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <div class="card-title">零食饮料水果</div>
+    <table>
+      <tbody>
+        <tr><td>矿泉水/饮料（8天）</td><td>¥170</td></tr>
+        <tr><td>冰淇淋/冷饮</td><td>¥110</td></tr>
+        <tr><td>水果（沿途买）</td><td>¥110</td></tr>
+        <tr><td>赶海/海滩零食</td><td>¥60</td></tr>
+        <tr style="font-weight:700;"><td>小计</td><td>¥450</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="highlight-box">
+    <strong>餐饮总计：¥4,980</strong>（北辰不含早，Day5/6荣成段餐费略调高；如星程不含早餐，再加¥180）
+  </div>
+  <div class="tip-box">
+    <strong>💡 省钱提示：</strong>海鲜别在景区门口吃，价格翻倍。威海韩乐坊韩餐正宗且便宜，6人¥360能吃很饱。荣成成山镇餐饮比景区便宜。徐州美食（地锅鸡/把子肉）性价比高。
+  </div>
+</section>
+
+<!-- 预算总汇 -->
+<section id="budget">
+  <div class="section-title"><span class="icon">💰</span> 费用总预算</div>
+  <div class="budget-total">
+    <div class="label">6人8天总预算（单间房·修订版）</div>
+    <div class="amount">约¥12,400</div>
+  </div>
+  <div class="card">
+    <table>
+      <thead><tr><th>项目</th><th>金额</th><th>备注</th></tr></thead>
+      <tbody>
+        <tr><td>🏠 住宿（单间）</td><td>¥3,715</td><td>日照1431+北辰2034+徐州250</td></tr>
+        <tr><td>🛣️ 交通（过路费）</td><td>¥925</td><td>电费为0（理想免费充电额度）；其中北辰→徐州/徐州→无锡两段为高德估算，以实测为准</td></tr>
+        <tr><td>🎫 门票</td><td>¥2,505*</td><td>荣成收费景点多，6人费用显著高于原方案；票价为估算*</td></tr>
+        <tr><td>🍽️ 餐饮</td><td>¥4,980</td><td>含零食饮料</td></tr>
+        <tr style="font-weight:700; font-size: 16px;"><td>合计</td><td>约¥12,400</td><td>另一间房费用未计入；酒店/门票价为估算，以实际下单为准</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn-box">
+    <strong>⚠️ 预算上浮提醒：</strong>相比原方案C（¥10,600），本修订版因新增荣成多个收费景点（摩天岭/海驴岛/神雕山/成山头/鸡鸣岛），<strong>门票从¥661升至约¥2,505，总预算上浮约¥1,800</strong>。<b>若西霞口系景点实际票价较高或加购福如东海演出，总预算可能达¥13,000-14,000</b>。想控预算可在成山头与神雕山中二选一，或放弃鸡鸣岛船票。过路费中"北辰→徐州"与"徐州→无锡"两段为按里程估算，建议你用高德地图实测后替换。
+  </div>
+</section>
+
+<!-- 准备清单 -->
+<section id="checklist">
+  <div class="section-title"><span class="icon">📋</span> 出发前准备清单</div>
+  
+  <div class="card">
+    <div class="checklist-group">
+      <div class="checklist-group-title">🚗 车辆（EV）</div>
+      <ul class="checklist">
+        <li>出发前做一次全车检查（轮胎、刹车、空调、冷却液）</li>
+        <li>充满电（100%出发）</li>
+        <li>检查随车充/充电线是否在车上</li>
+        <li>ETC余额充足</li>
+        <li>备胎/补胎工具、三角警示牌、灭火器</li>
+      </ul>
+    </div>
+    <div class="checklist-group">
+      <div class="checklist-group-title">📱 充电App</div>
+      <ul class="checklist">
+        <li>e充电（国网官方）</li>
+        <li>特来电</li>
+        <li>高德/百度地图（搜"充电站"）</li>
+        <li>理想App（如有专属充电网络）</li>
+      </ul>
+    </div>
+    <div class="checklist-group">
+      <div class="checklist-group-title">📄 证件</div>
+      <ul class="checklist">
+        <li>身份证×6（所有景点需身份证购票）</li>
+        <li>驾驶证、行驶证</li>
+        <li>保险卡</li>
+      </ul>
+    </div>
+    <div class="checklist-group">
+      <div class="checklist-group-title">☀️ 防晒防暑</div>
+      <ul class="checklist">
+        <li>防晒霜（SPF50+）×2</li>
+        <li>遮阳帽×4（大人+孩子）</li>
+        <li>防晒衣/防晒袖套</li>
+        <li>墨镜</li>
+        <li>便携小风扇</li>
+        <li>藿香正气水/风油精</li>
+      </ul>
+    </div>
+    <div class="checklist-group">
+      <div class="checklist-group-title">🦀 赶海/喂鸥装备</div>
+      <ul class="checklist">
+        <li>小桶×2、小铲子×2（赶海）</li>
+        <li>防滑鞋/洞洞鞋</li>
+        <li>面包/火腿肠（海驴岛、鸡鸣岛喂海鸥用）</li>
+        <li>防晒帽</li>
+      </ul>
+    </div>
+    <div class="checklist-group">
+      <div class="checklist-group-title">🎒 其他</div>
+      <ul class="checklist">
+        <li>潮汐表小程序（微信搜"潮汐表精灵"，Day2/Day4赶海用）</li>
+        <li>各景区公众号（西霞口/成山头/鸡鸣岛船票提前查；福如东海演出时间）</li>
+        <li>充电宝×2</li>
+        <li>车载充电器/数据线</li>
+        <li>垃圾袋</li>
+        <li>常用药：晕车药、肠胃药、创可贴、退烧药</li>
+        <li>延长线（部分酒店慢充可能用得到）</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 注意事项 -->
+<section id="tips">
+  <div class="section-title"><span class="icon">⚠️</span> 注意事项</div>
+  
+  <div class="card">
+    <div class="card-title">🌤️ 天气</div>
+    <ul style="padding-left: 20px; font-size: 14px; line-height: 2;">
+      <li>8月初山东沿海气温29-33℃，紫外线强，做好防晒</li>
+      <li>可能遇到台风季，关注天气预报，雨天可调整室内活动</li>
+      <li>海边早晚温差不大，但海风大时建议带薄外套</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🍽️ 饮食</div>
+    <ul style="padding-left: 20px; font-size: 14px; line-height: 2;">
+      <li>海鲜过敏者提前告知</li>
+      <li>海鲜不要和大量水果同食，容易腹泻</li>
+      <li>买海鲜可以去当地早市，价格比景区便宜一半</li>
+      <li>海鲜别在景区门口吃，去本地人去的渔家乐、韩乐坊、成山镇、徐州本地菜馆</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🛡️ 安全</div>
+    <ul style="padding-left: 20px; font-size: 14px; line-height: 2;">
+      <li>海边游泳注意潮汐，不要去无人看管的野海滩</li>
+      <li>孩子玩水必须有大人看护，不要超过齐腰深</li>
+      <li>赶海注意退潮时间，涨潮前必须返回</li>
+      <li>环海路自驾注意弯道，减速慢行</li>
+      <li>布鲁威斯号礁石区湿滑，穿防滑鞋，勿攀爬锈蚀船体</li>
+      <li>鸡鸣岛坐船注意末班船时间，带好小孩防落水</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🚦 交通</div>
+    <ul style="padding-left: 20px; font-size: 14px; line-height: 2;">
+      <li>威海环海路部分路段弯多路窄，注意安全</li>
+      <li>高速服务区暑期人多，中午吃饭可能排队，可自带干粮</li>
+      <li>充电尽量在午饭/休息时间进行，不额外浪费时间</li>
+      <li>北辰→荣成景点单程40-60min，两个司机轮换最佳</li>
+      <li>布鲁威斯号夏季环海公路极堵，建议清晨/傍晚前往</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🛒 购物</div>
+    <ul style="padding-left: 20px; font-size: 14px; line-height: 2;">
+      <li>日照海鲜干货（鱿鱼丝、烤虾）性价比高</li>
+      <li>威海韩国零食/化妆品比国内便宜</li>
+      <li>徐州可带小孩酥糖、牛蒡酱等特产</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🌧️ 雨天备选</div>
+    <ul style="padding-left: 20px; font-size: 14px; line-height: 2;">
+      <li>日照：日照海洋公园（室内）、森林公园林间（遮雨）</li>
+      <li>威海：韩乐坊室内购物、威海博物馆（免费）</li>
+      <li>荣成：西霞口景区室内馆、成山头博物馆；布鲁威斯号雨天风浪大不建议去</li>
+      <li>徐州：回龙窝/户部山室内逛、博物馆</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 预约提醒 -->
+<section id="booking">
+  <div class="section-title"><span class="icon">📅</span> 关键预约提醒</div>
+  <div class="card">
+    <table>
+      <thead><tr><th>项目</th><th>预约方式</th><th>提前时间</th></tr></thead>
+      <tbody>
+        <tr><td>日照森林公园</td><td>携程/美团（部分需预约）</td><td>当天或提前1天</td></tr>
+        <tr><td>西霞口景区（摩天岭/海驴岛/神雕山）</td><td>公众号"西霞口旅游"或携程</td><td>提前1天/当天</td></tr>
+        <tr><td>成山头</td><td>公众号"成山头风景名胜区"或携程</td><td>提前1天/当天</td></tr>
+        <tr><td>鸡鸣岛船票</td><td>公众号"鸡鸣岛"或携程（注意末班船）</td><td>提前1天</td></tr>
+        <tr><td>福如东海演出</td><td>景区公众号查演出场次时间</td><td>出发前确认</td></tr>
+        <tr><td>赶海潮汐时间</td><td>微信小程序"潮汐表精灵"</td><td>出发前一天查</td></tr>
+        <tr><td>酒店入住</td><td>携程/华住会（日照3晚、北辰3晚、徐州1晚）</td><td>尽快确认</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div style="text-align: center; padding: 20px; color: var(--text-secondary); font-size: 12px;">
+  方案C · 修订版（Day4起按威海市区沿海+荣成东海岸调整）· 祝旅途愉快！一路平安！🚗💨<br>
+  （本文件为方案C独立版，原方案A攻略HTML保留不动）
+</div>
+
+</div>
+
+</body>
+</html>
